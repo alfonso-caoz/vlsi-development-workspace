@@ -184,7 +184,7 @@ Create the local static HTML documentation by running the command from folder `v
 ./docs/build.sh
 ```
 
-Then upload to the repo the updated folder `.docs/html`, Project and Subprojects documentation. The repository is configured for Github to deploy it in **Pages** (Configuration, Pages, deploy from branch, select the branch (main or another branch), from folder /docs).
+Then upload to the repo the updated folder `./docs/html`, Project and Subprojects documentation. The repository is configured for Github to deploy it in **Pages** (Configuration, Pages, deploy from branch, select the branch (main or another branch), from folder /docs).
 
 - [Documentation](https://alfonso-caoz.github.io/vlsi-development-workspace/html/index.html)
 
